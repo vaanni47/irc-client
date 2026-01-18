@@ -1,0 +1,7 @@
+{
+  "server": "irc.libera.chat",
+  "port": 6667,
+  "nick": "VaanniBot",
+  "realname": "Vaanni Raaj",
+  "channel": "#gdg-test"
+}
